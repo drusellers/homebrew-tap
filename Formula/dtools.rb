@@ -1,9 +1,9 @@
 class Dtools < Formula
   desc "Collection of command-line tools for managing personal machines"
   homepage "https://github.com/drusellers/dtools"
-  url "https://github.com/drusellers/dtools/releases/download/v2026.10.26.122725-728cb3a/dtools-v2026.10.26.122725-728cb3a.tar.gz"
-  version "2026.10.26.122725-728cb3a"
-  sha256 "d0c3faa07eb926aa2cb6942c2cabd6205314dcfb67ac7355c8330c0a59bbb623"
+  url "https://github.com/drusellers/dtools/releases/download/v2026.12.22.160557-e7642b5/dtools-v2026.12.22.160557-e7642b5.tar.gz"
+  version "2026.12.22.160557-e7642b5"
+  sha256 "8cdf84a6ebc4dff4d772a019046b50afa12c18a9646be8f7bb1d05f9b2946ac3"
   license "Apache-2.0"
   head "https://github.com/drusellers/dtools.git", branch: "main"
 

@@ -1,0 +1,3 @@
+[tasks.update-dtools]
+description = "Update and validate the dtools formula locally"
+run = "bash scripts/update-dtools.sh"

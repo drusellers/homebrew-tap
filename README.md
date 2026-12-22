@@ -91,6 +91,21 @@ brew install --HEAD drusellers/tap/dtools
 
 For `dtools`, run the **Update dtools formula** workflow from the Actions tab to update `Formula/dtools.rb` and open a pull request for the latest release. You can optionally provide a specific release tag.
 
+If GitHub's macOS runners are busy, run the same update and validation on your
+Mac with mise, Homebrew, and an authenticated `gh`:
+
+```sh
+mise run update-dtools                              # latest release
+mise run update-dtools v2026.10.20.102433-e42dc12     # specific release
+mise run update-dtools --pr                         # also push a branch and open a PR
+```
+
+The task verifies the release checksum, updates `Formula/dtools.rb`, and runs
+Ruby syntax, Homebrew style, strict audit, install, and test checks. It may
+install or upgrade your local `dtools`. Without `--pr`, it leaves the formula
+diff for review and does not commit or push. Run with `--pr` from a clean,
+up-to-date `main` checkout; the task leaves you on the new update branch.
+
 To update manually when cutting a new upstream release:
 
 ```sh
